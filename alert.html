@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>Alert Example</title>
+    </head>
+    <body>
+   <p id = "error_message"></p>
+
+   <script>
+    try {
+        addalert("welcome user!")
+    }
+    catch (err) {
+        document.getElementById("error_message").innerHTML = err.message;
+    }
+   </script>
+    </body>
+</html>
